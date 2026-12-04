@@ -1,4 +1,3 @@
-# CRM
 <!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CRM Commercial local</title>
 <style>
 :root{--bg:#f4f6f9;--c:#fff;--t:#182230;--m:#667085;--l:#e3e7ee;--a:#1f5eff;--n:#132238;--g:#12805c;--r:#c4320a}
